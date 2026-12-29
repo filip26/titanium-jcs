@@ -17,7 +17,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
 import com.apicatalog.tree.io.Tree;
-import com.apicatalog.tree.io.jakcson.Jackson2Parser;
+import com.apicatalog.tree.io.jackson.Jackson2Parser;
 import com.fasterxml.jackson.core.JsonFactory;
 
 class JcsTest {
